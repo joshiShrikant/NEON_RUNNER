@@ -1,0 +1,5 @@
+{
+  "name": "Neon Overdrive AI",
+  "description": "An infinite arcade racer where you dodge traffic and obstacles. Features real-time AI commentary from your Pit Chief using Gemini.",
+  "requestFramePermissions": []
+}
